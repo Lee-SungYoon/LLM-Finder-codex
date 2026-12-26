@@ -4,3 +4,7 @@ out/
 .DS_Store
 npm-debug.log*
 *.tsbuildinfo
+.env
+.env.local
+.env.*.local
+!.env.example
